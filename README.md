@@ -7,7 +7,7 @@
 **Diseñɑdoɾɑ UI/UX & Developeɾ** 
 
 
-<a href="mailto:kyowangnet@gmail.com"><img src="https://img.shields.io/badge/-fwangnet24%40gmail.com-294C39?style=flat-square&logo=gmail&logoColor=white" alt="Enviar correo" /></a>
+<a href="mailto:kyowangnet@gmail.com"><img src="https://img.shields.io/badge/-kyowangnet%40gmail.com-294C39?style=flat-square&logo=gmail&logoColor=white" alt="Enviar correo" /></a>
 <a href="https://discord.com/users/cottonbubbles"><img src="https://img.shields.io/badge/Discord-cottonbubbles-294C39?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 
 
